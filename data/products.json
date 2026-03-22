@@ -1,0 +1,23 @@
+[
+  {
+    "targetPlatform": "Shopify",
+    "targetCurrency": "USD",
+    "condition": "100% Brand New",
+    "category": "Electronics",
+    "sku": "Available Sizes\t① 5.5 cm (standard) ② 10 cm (jumbo)",
+    "title": "UV Reactive Roast Duck Charm",
+    "stock": 5,
+    "description": "Product Overview:\nIntroducing our innovative UV Color-Changing Roast Duck Pendant, a fun and functional accessory that combines exquisite craftsmanship with smart UV technology. Made from high-quality soft PVC, this adorable duck transforms from a “plain white duck” into a “golden roast duck” when exposed to sunlight—the stronger the UV rays, the deeper and richer the color becomes. It’s not just a charming accessory but also a playful reminder to reapply sunscreen!",
+    "sourceUrl": "http://detail.m.1688.com/page/index.htm?offerId=1014307837079",
+    "sourcePriceCny": 3,
+    "targetPrice": 3.45,
+    "mainImage": "https://foreign-trade-admin-1254206734.cos.ap-hongkong.myqcloud.com/foreign/products/1774018449625-czhdne-main.jpg",
+    "detailImages": [
+      "https://foreign-trade-admin-1254206734.cos.ap-hongkong.myqcloud.com/foreign/products/1774018451312-nn1db5-detail-1.jpg",
+      "https://foreign-trade-admin-1254206734.cos.ap-hongkong.myqcloud.com/foreign/products/1774018451313-tq7p2g-detail-2.jpg",
+      "https://foreign-trade-admin-1254206734.cos.ap-hongkong.myqcloud.com/foreign/products/1774018451314-33pnfp-detail-3.jpg"
+    ],
+    "updatedAt": 1774161515464,
+    "id": 6
+  }
+]
